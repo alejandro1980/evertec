@@ -1,0 +1,281 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|c:\\users\\54115\\desktop\\entrevista tecnica\\evertec\\evertec\\domain\\enums\\cardstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|solutionrelative:evertec\\domain\\enums\\cardstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|c:\\users\\54115\\desktop\\entrevista tecnica\\evertec\\evertec\\application\\services\\cardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|solutionrelative:evertec\\application\\services\\cardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|c:\\users\\54115\\desktop\\entrevista tecnica\\evertec\\evertec\\application\\interfaces\\icardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|solutionrelative:evertec\\application\\interfaces\\icardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|c:\\users\\54115\\desktop\\entrevista tecnica\\evertec\\evertec\\application\\dto\\cardgriditemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|solutionrelative:evertec\\application\\dto\\cardgriditemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|c:\\users\\54115\\desktop\\entrevista tecnica\\evertec\\evertec\\application\\dto\\updatecardstatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|solutionrelative:evertec\\application\\dto\\updatecardstatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|c:\\users\\54115\\desktop\\entrevista tecnica\\evertec\\evertec\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|solutionrelative:evertec\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|c:\\users\\54115\\desktop\\entrevista tecnica\\evertec\\evertec\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|solutionrelative:evertec\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|c:\\users\\54115\\desktop\\entrevista tecnica\\evertec\\evertec\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|solutionrelative:evertec\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|c:\\users\\54115\\desktop\\entrevista tecnica\\evertec\\evertec\\domain\\entities\\estadotarjeta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|solutionrelative:evertec\\domain\\entities\\estadotarjeta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|c:\\users\\54115\\desktop\\entrevista tecnica\\evertec\\evertec\\controllers\\statescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|solutionrelative:evertec\\controllers\\statescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|c:\\users\\54115\\desktop\\entrevista tecnica\\evertec\\evertec\\evertec.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|solutionrelative:evertec\\evertec.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|c:\\users\\54115\\desktop\\entrevista tecnica\\evertec\\evertec\\application\\dto\\cardhistoryitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|solutionrelative:evertec\\application\\dto\\cardhistoryitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|c:\\users\\54115\\desktop\\entrevista tecnica\\evertec\\evertec\\data\\everteccontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|solutionrelative:evertec\\data\\everteccontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|c:\\users\\54115\\desktop\\entrevista tecnica\\evertec\\evertec\\domain\\entities\\clientetarjeta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|solutionrelative:evertec\\domain\\entities\\clientetarjeta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|c:\\users\\54115\\desktop\\entrevista tecnica\\evertec\\evertec\\domain\\entities\\infotarjeta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|solutionrelative:evertec\\domain\\entities\\infotarjeta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|c:\\users\\54115\\desktop\\entrevista tecnica\\evertec\\evertec\\domain\\entities\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E2BBF8-D42A-4399-841F-424C3CD82CBD}|evertec\\evertec.csproj|solutionrelative:evertec\\domain\\entities\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 297,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UpdateCardStateDto.cs",
+              "DocumentMoniker": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Application\\Dto\\UpdateCardStateDto.cs",
+              "RelativeDocumentMoniker": "evertec\\Application\\Dto\\UpdateCardStateDto.cs",
+              "ToolTip": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Application\\Dto\\UpdateCardStateDto.cs",
+              "RelativeToolTip": "evertec\\Application\\Dto\\UpdateCardStateDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAAAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T01:23:24.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "evertec\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Properties\\launchSettings.json",
+              "RelativeToolTip": "evertec\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABoAAABHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-25T00:23:00.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Program.cs",
+              "RelativeDocumentMoniker": "evertec\\Program.cs",
+              "ToolTip": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Program.cs",
+              "RelativeToolTip": "evertec\\Program.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAQwBIAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T18:33:35.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\appsettings.json",
+              "RelativeDocumentMoniker": "evertec\\appsettings.json",
+              "ToolTip": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\appsettings.json",
+              "RelativeToolTip": "evertec\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-21T18:30:52.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ICardService.cs",
+              "DocumentMoniker": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Application\\Interfaces\\ICardService.cs",
+              "RelativeDocumentMoniker": "evertec\\Application\\Interfaces\\ICardService.cs",
+              "ToolTip": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Application\\Interfaces\\ICardService.cs",
+              "RelativeToolTip": "evertec\\Application\\Interfaces\\ICardService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAABMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T19:04:54.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CardService.cs",
+              "DocumentMoniker": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Application\\Services\\CardService.cs",
+              "RelativeDocumentMoniker": "evertec\\Application\\Services\\CardService.cs",
+              "ToolTip": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Application\\Services\\CardService.cs",
+              "RelativeToolTip": "evertec\\Application\\Services\\CardService.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAYwAkAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T19:05:38.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StatesController.cs",
+              "DocumentMoniker": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Controllers\\StatesController.cs",
+              "RelativeDocumentMoniker": "evertec\\Controllers\\StatesController.cs",
+              "ToolTip": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Controllers\\StatesController.cs",
+              "RelativeToolTip": "evertec\\Controllers\\StatesController.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAAwBgAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T16:25:36.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CardGridItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Application\\Dto\\CardGridItemDto.cs",
+              "RelativeDocumentMoniker": "evertec\\Application\\Dto\\CardGridItemDto.cs",
+              "ToolTip": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Application\\Dto\\CardGridItemDto.cs",
+              "RelativeToolTip": "evertec\\Application\\Dto\\CardGridItemDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAoAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T19:01:25.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "evertec.csproj",
+              "DocumentMoniker": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\evertec.csproj",
+              "RelativeDocumentMoniker": "evertec\\evertec.csproj",
+              "ToolTip": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\evertec.csproj",
+              "RelativeToolTip": "evertec\\evertec.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-24T16:08:38.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CardHistoryItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Application\\Dto\\CardHistoryItemDto.cs",
+              "RelativeDocumentMoniker": "evertec\\Application\\Dto\\CardHistoryItemDto.cs",
+              "ToolTip": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Application\\Dto\\CardHistoryItemDto.cs",
+              "RelativeToolTip": "evertec\\Application\\Dto\\CardHistoryItemDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T19:02:16.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ClienteTarjeta.cs",
+              "DocumentMoniker": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Domain\\Entities\\ClienteTarjeta.cs",
+              "RelativeDocumentMoniker": "evertec\\Domain\\Entities\\ClienteTarjeta.cs",
+              "ToolTip": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Domain\\Entities\\ClienteTarjeta.cs",
+              "RelativeToolTip": "evertec\\Domain\\Entities\\ClienteTarjeta.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAuwAUAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T18:39:47.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EvertecContext.cs",
+              "DocumentMoniker": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Data\\EvertecContext.cs",
+              "RelativeDocumentMoniker": "evertec\\Data\\EvertecContext.cs",
+              "ToolTip": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Data\\EvertecContext.cs",
+              "RelativeToolTip": "evertec\\Data\\EvertecContext.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAYwA8AAAA9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T14:58:02.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CardState.cs",
+              "DocumentMoniker": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Domain\\Enums\\CardState.cs",
+              "RelativeDocumentMoniker": "evertec\\Domain\\Enums\\CardState.cs",
+              "ToolTip": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Domain\\Enums\\CardState.cs",
+              "RelativeToolTip": "evertec\\Domain\\Enums\\CardState.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T18:43:07.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EstadoTarjeta.cs",
+              "DocumentMoniker": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Domain\\Entities\\EstadoTarjeta.cs",
+              "RelativeDocumentMoniker": "evertec\\Domain\\Entities\\EstadoTarjeta.cs",
+              "ToolTip": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Domain\\Entities\\EstadoTarjeta.cs",
+              "RelativeToolTip": "evertec\\Domain\\Entities\\EstadoTarjeta.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAA1wAAAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T18:37:01.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "InfoTarjeta.cs",
+              "DocumentMoniker": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Domain\\Entities\\InfoTarjeta.cs",
+              "RelativeDocumentMoniker": "evertec\\Domain\\Entities\\InfoTarjeta.cs",
+              "ToolTip": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Domain\\Entities\\InfoTarjeta.cs",
+              "RelativeToolTip": "evertec\\Domain\\Entities\\InfoTarjeta.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T18:36:15.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Domain\\Entities\\Cliente.cs",
+              "RelativeDocumentMoniker": "evertec\\Domain\\Entities\\Cliente.cs",
+              "ToolTip": "C:\\Users\\54115\\Desktop\\Entrevista Tecnica\\evertec\\evertec\\Domain\\Entities\\Cliente.cs",
+              "RelativeToolTip": "evertec\\Domain\\Entities\\Cliente.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T18:35:30.157Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
